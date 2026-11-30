@@ -1,0 +1,10 @@
+apply:
+  - ./common.module-template.yaml
+
+settings:
+  android:
+    minSdk: 28
+    compileSdk: 37
+    targetSdk: 37
+  jvm:
+    release: 17

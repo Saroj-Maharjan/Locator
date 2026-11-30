@@ -1,0 +1,10 @@
+settings:
+  kotlin:
+    version: 2.4.10
+    freeCompilerArgs:
+      - -Xexpect-actual-classes
+    serialization:
+      version: 1.13.0
+  jvm:
+    jdk:
+      version: 17

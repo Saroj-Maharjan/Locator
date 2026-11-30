@@ -1,0 +1,20 @@
+product: android/app
+
+apply:
+  - ../../android.module-template.yaml
+  - ../../compose.module-template.yaml
+
+dependencies:
+  - ../shared
+  - androidx.activity:activity-compose:1.10.1
+  - $compose.uiTooling
+
+settings:
+  android:
+    applicationId: com.sawrose.sample
+    namespace: com.sawrose.sample
+    versionCode: 1
+    versionName: 1.0.0
+    resourcePackaging:
+      excludes:
+        - "META-INF/{AL2.0,LPGL-2.1}"

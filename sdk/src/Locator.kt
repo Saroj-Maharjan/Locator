@@ -1,11 +1,7 @@
 package com.sawrose.locator
 
-import kotlinx.coroutines.flow.Flow
+import com.sawrose.locator.core.location.Locator
 
-interface Locator<out T : LocationManager> {
-    val location: Flow<T>
-}
-
-fun Locator(
+fun locator(
     buildAction: LocatorBuilder.() -> Unit = {},
-): PlatformLocator = LocatorBuilder().apply(buildAction).build()
+): Locator = LocatorBuilder().apply(buildAction).build()

@@ -6,4 +6,4 @@ This Sdk can be installed using KMP.
 
 ## Features
 - Developed in KMP.
-- Uses Amper to manage dependencies.
+- Uses kotlin toolchain to manage dependencies.

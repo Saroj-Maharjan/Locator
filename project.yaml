@@ -1,0 +1,8 @@
+modules:
+  - core-tools-android
+  - core/location
+  - core/logging
+  - core/model
+  - sample/androidApp
+  - sample/shared
+  - sdk

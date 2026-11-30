@@ -1,0 +1,13 @@
+product:
+  type: lib
+  platforms: [ android ]
+
+apply:
+  - ../android.module-template.yaml
+
+settings:
+  android:
+    namespace: com.sawrose.locator.tools
+
+dependencies:
+  - $libs.androidx.startup
